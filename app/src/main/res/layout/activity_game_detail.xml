@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Gambar Game dengan background dan corner radius -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="280dp"
+            android:layout_marginBottom="24dp"
+            android:background="@drawable/bg_game_image"
+            android:clipToOutline="true">
+
+            <ImageView
+                android:id="@+id/ivDetailGameImage"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_game_placeholder"
+                android:contentDescription="Game image" />
+
+        </LinearLayout>
+
+        <!-- Judul Game -->
+        <TextView
+            android:id="@+id/tvDetailTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Honkai Star Rail"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#1E293B"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Harga -->
+        <TextView
+            android:id="@+id/tvDetailPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rp 0"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#059669"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Label Deskripsi -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Deskripsi Game"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#334155"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Deskripsi Game -->
+        <TextView
+            android:id="@+id/tvDetailDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Honkai: Star Rail adalah game role-playing sci-fi fantasi yang dikembangkan miHoYo. Bergabunglah dengan Trailblazer dalam petualangan epik melintasi bintang-bintang."
+            android:textSize="16sp"
+            android:textColor="#64748B"
+            android:lineSpacingExtra="8dp"
+            android:layout_marginBottom="32dp" />
+
+        <!-- Tombol Aksi -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2">
+
+            <!-- Tombol Kembali -->
+            <Button
+                android:id="@+id/btnDetailBack"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_marginEnd="12dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_button_gray"
+                android:text="KEMBALI"
+                android:textColor="@android:color/white"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

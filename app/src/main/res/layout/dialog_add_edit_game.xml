@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#FFFFFF">
+
+    <!-- Header -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🎮 Game Information"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#1E293B"
+        android:gravity="center"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Judul Game -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Judul Game *"
+        android:textSize="14sp"
+        android:textColor="#374151"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp" />
+
+    <EditText
+        android:id="@+id/etGameTitle"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Masukkan judul game"
+        android:background="@drawable/ic_edit_text_background"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:textSize="14sp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Harga -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Harga *"
+        android:textSize="14sp"
+        android:textColor="#374151"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp" />
+
+    <EditText
+        android:id="@+id/etGamePrice"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Masukkan harga"
+        android:inputType="number"
+        android:background="@drawable/ic_edit_text_background"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:textSize="14sp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- URL Gambar -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="URL Gambar"
+        android:textSize="14sp"
+        android:textColor="#374151"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp" />
+
+    <EditText
+        android:id="@+id/etImageUrl"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="https://example.com/image.jpg (opsional)"
+        android:background="@drawable/ic_edit_text_background"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:textSize="14sp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Deskripsi -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Deskripsi"
+        android:textSize="14sp"
+        android:textColor="#374151"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp" />
+
+    <EditText
+        android:id="@+id/etGameDesc"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:hint="Masukkan deskripsi game"
+        android:background="@drawable/ic_edit_text_background"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:gravity="top"
+        android:textSize="14sp"
+        android:minLines="4" />
+
+    <!-- Required Note -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="* Wajib diisi"
+        android:textSize="12sp"
+        android:textColor="#6B7280"
+        android:layout_marginTop="12dp" />
+
+</LinearLayout>
